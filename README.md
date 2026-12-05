@@ -6,7 +6,7 @@
 NestAgain ordnet Teile aus SVG-Dateien materialsparend auf Platten an – als Alternative zu
 Deepnest. SVG rein (z. B. aus CorelDRAW), genestete SVG raus (z. B. für LightBurn).
 
-![NestAgain](docs/img/screen-de.png)
+![NestAgain](img/screen-de.png)
 
 ## Funktionen
 
