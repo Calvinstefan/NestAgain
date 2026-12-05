@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="NestAgain">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#212429"/>
+  <rect x="8" y="8" width="48" height="48" rx="4" fill="#fdf6e3"/>
+  <circle cx="21" cy="21" r="9.5" fill="#a5d8ff" stroke="#e03131" stroke-width="1.6"/>
+  <circle cx="21" cy="21" r="4" fill="#fdf6e3" stroke="#e03131" stroke-width="1.6"/>
+  <path d="M32.5 11.5h12v12h-5.5v-6.5h-6.5z" fill="#b2f2bb" stroke="#e03131" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M11.5 52.5l9.5-17 9.5 17z" fill="#ffd8a8" stroke="#e03131" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="33" y="31" width="19.5" height="21.5" rx="2" fill="#eebefa" stroke="#e03131" stroke-width="1.6"/>
+  <circle cx="42.75" cy="41.75" r="4.2" fill="#fdf6e3" stroke="#e03131" stroke-width="1.6"/>
+</svg>

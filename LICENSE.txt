@@ -1,0 +1,90 @@
+NestAgain – Lizenzvertrag für Endnutzer / End User License Agreement
+Copyright (c) 2026 Stefan Stolzki. Alle Rechte vorbehalten / All rights reserved.
+
+=== DEUTSCH (maßgebliche Fassung) ===
+
+1. Gegenstand
+   NestAgain („Software“) wird kostenlos als Freeware überlassen. Mit der Installation
+   oder Nutzung erklären Sie sich mit diesen Bedingungen einverstanden.
+
+2. Erlaubt
+   - Die Software auf beliebig vielen eigenen Geräten zu installieren und zu nutzen,
+     privat wie gewerblich (z. B. für Auftragsarbeiten mit dem Laser).
+   - Mit der Software erzeugte Dateien (Nesting-Ergebnisse) uneingeschränkt zu verwenden.
+
+3. Nicht erlaubt
+   - Die Software zu verändern, zu bearbeiten, zu übersetzen, weiterzuentwickeln oder
+     abgeleitete Werke daraus zu erstellen.
+   - Die Software zu dekompilieren, zu disassemblieren oder auf andere Weise ihren
+     Quelltext zu rekonstruieren, soweit dies nicht nach § 69e UrhG zwingend erlaubt ist.
+   - Die Software ganz oder teilweise zu verkaufen, zu vermieten, gegen Entgelt
+     weiterzugeben oder in andere Produkte einzubauen.
+   - Die Software auf anderen Wegen als den offiziellen Download-Seiten des Urhebers
+     zu verbreiten. Verlinken auf die offiziellen Seiten ist ausdrücklich erwünscht.
+   - Urheberrechtsvermerke, Programmnamen oder diesen Lizenztext zu entfernen oder zu ändern.
+   Weiterentwicklung und Änderungen der Software liegen ausschließlich beim Urheber.
+   Verbesserungsvorschläge und Wünsche nach neuen Funktionen sind herzlich willkommen;
+   mit dem Einreichen räumen Sie dem Urheber das Recht ein, die Idee frei und ohne
+   Vergütung umzusetzen.
+
+4. Gewährleistung
+   Die Software wird unentgeltlich und „wie besehen“ überlassen, ohne Zusicherung
+   bestimmter Eigenschaften, Fehlerfreiheit oder Eignung für einen bestimmten Zweck.
+   Es besteht kein Anspruch auf Support, Fehlerbehebung oder Weiterentwicklung.
+   Nesting-Ergebnisse sind vor dem Zuschnitt vom Nutzer selbst zu prüfen
+   (Lage, Abstände, Plattengröße, Vollständigkeit). Material- und Maschinenschäden,
+   Fehlschnitte und Materialverlust infolge ungeprüfter Ergebnisse trägt der Nutzer.
+
+5. Haftung
+   Der Urheber haftet – gleich aus welchem Rechtsgrund – nur
+   a) bei Vorsatz und grober Fahrlässigkeit,
+   b) bei Verletzung von Leben, Körper oder Gesundheit,
+   c) bei arglistig verschwiegenen Mängeln sowie
+   d) soweit eine Haftung nach dem Produkthaftungsgesetz oder anderen zwingenden
+      gesetzlichen Vorschriften besteht.
+   Im Übrigen ist jede Haftung ausgeschlossen, insbesondere für Datenverlust,
+   entgangenen Gewinn, Produktionsausfall, Material- und Folgeschäden.
+
+6. Freiwillige Unterstützung
+   Freiwillige Zahlungen („Unterstützen“) sind ein Dankeschön ohne Gegenleistung.
+   Sie begründen keinen Kauf-, Werk- oder Dienstvertrag und keine Ansprüche auf
+   Support, Funktionen oder Gewährleistung. Es handelt sich nicht um Spenden im
+   steuerlichen Sinn; eine Zuwendungsbestätigung kann nicht ausgestellt werden.
+
+7. Fremdkomponenten
+   Die Software enthält Komponenten Dritter (u. a. Qt for Python/PySide6 unter LGPL-3.0,
+   NumPy, pyclipper, svgelements). Für diese gelten ausschließlich deren eigene Lizenzen,
+   siehe Ordner „licenses“ und die Datei THIRD_PARTY_NOTICES.txt. Diese Lizenz schränkt
+   die Rechte an den Fremdkomponenten nicht ein.
+
+8. Schlussbestimmungen
+   Es gilt deutsches Recht unter Ausschluss des UN-Kaufrechts. Sollte eine Bestimmung
+   unwirksam sein, bleibt die Wirksamkeit der übrigen unberührt.
+
+=== ENGLISH (convenience translation; the German version prevails) ===
+
+1. NestAgain ("Software") is provided free of charge as freeware. By installing or using it
+   you accept these terms.
+2. You may install and use the Software on any number of your own devices, for private and
+   commercial purposes, and freely use the files you create with it.
+3. You may NOT modify, adapt, translate or further develop the Software or create derivative
+   works; decompile or disassemble it (except where mandatory law permits); sell, rent or
+   bundle it; distribute it other than through the author's official download pages (linking
+   is welcome); or remove copyright notices. Development of the Software rests solely with the
+   author. Suggestions and feature requests are very welcome; by submitting them you allow the
+   author to implement the idea freely and without compensation.
+4. The Software is provided "as is", without warranty of any kind, including fitness for a
+   particular purpose. There is no entitlement to support or updates. You must check nesting
+   results before cutting; damage, miscuts and material loss from unchecked results are your
+   responsibility.
+5. The author is liable only for intent and gross negligence, injury to life, body or health,
+   fraudulently concealed defects, and where mandatory law (e.g. product liability law)
+   requires. Any other liability is excluded, in particular for data loss, lost profit,
+   downtime, material and consequential damage.
+6. Voluntary payments ("support") are a thank-you without consideration and create no
+   contract, claims to support, features or warranty. They are not tax-deductible donations.
+7. Third-party components (incl. Qt for Python/PySide6 under LGPL-3.0, NumPy, pyclipper,
+   svgelements) are governed solely by their own licenses, see folder "licenses" and
+   THIRD_PARTY_NOTICES.txt.
+8. German law applies, excluding the UN Convention on Contracts for the International Sale
+   of Goods. If any provision is invalid, the remaining provisions remain in effect.

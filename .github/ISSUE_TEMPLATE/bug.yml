@@ -1,0 +1,36 @@
+name: Fehler melden / Report a bug
+description: Etwas funktioniert nicht wie erwartet / Something doesn't work as expected
+labels: ["Fehler / bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: NestAgain-Version
+      description: Steht im Dateinamen des Installers bzw. unter Windows „Apps“ / See installer file name or Windows "Apps"
+      placeholder: "0.7.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows-Version
+      placeholder: "Windows 11 24H2"
+  - type: textarea
+    id: what
+    attributes:
+      label: Was ist passiert? / What happened?
+      description: Schritte, damit ich es nachstellen kann / Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Was hätten Sie erwartet? / What did you expect?
+  - type: textarea
+    id: files
+    attributes:
+      label: Dateien / Files
+      description: |
+        Wenn möglich die SVG-Datei (oder das .lnest-Projekt) anhängen – gern als ZIP.
+        Bei Abstürzen hilft das Protokoll: %LOCALAPPDATA%\NestAgain\nestagain.log
+        If possible attach the SVG (or .lnest project), zipped. For crashes: %LOCALAPPDATA%\NestAgain\nestagain.log

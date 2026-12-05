@@ -1,0 +1,20 @@
+name: Idee oder Wunsch / Feature request
+description: Vorschlag für eine Verbesserung oder neue Funktion / Suggest an improvement or new feature
+labels: ["Idee / idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Was wünschen Sie sich? / What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Wofür brauchen Sie es? / What is it for?
+      description: Ein konkretes Beispiel aus Ihrer Arbeit hilft sehr / A concrete example from your work helps a lot
+  - type: markdown
+    attributes:
+      value: |
+        Mit dem Einreichen erlauben Sie, die Idee frei und ohne Vergütung in NestAgain umzusetzen.
+        By submitting you allow the idea to be implemented in NestAgain freely and without compensation.
