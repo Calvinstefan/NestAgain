@@ -12,7 +12,9 @@ Deepnest. SVG rein (z. B. aus CorelDRAW), genestete SVG raus (z. B. für LightBu
 
 - Exakte Konturen, Kurven und Farben bleiben im Export erhalten (Farben = LightBurn-Ebenen)
 - Teile in Löchern großer Teile, gemeinsame Schnittlinien, Füllmodus („Wie oft passt das Teil?“)
-- Drehungen automatisch je Teil, mehrere Plattengrößen, Abstand und Randabstand in mm
+- Drehungen automatisch je Teil, Abstand und Randabstand in mm
+- Startecke wählbar (z. B. unten links), passend zum Laser
+- Mehrere Plattengrößen und Reststücke – auf Wunsch wählt NestAgain die sparsamste Kombination
 - Laufend verbesserte Vorschläge, die besten 10 als Miniaturen
 - Projekte speichern und öffnen
 - Deutsch und Englisch
@@ -36,7 +38,7 @@ Pull Requests werden nicht angenommen (siehe [CONTRIBUTING.md](CONTRIBUTING.md))
 
 ## Unterstützen
 
-NestAgain ist und bleibt kostenlos. Wer Danke sagen möchte: [Einen Kaffee spendieren auf Ko-fi](https://ko-fi.com/nestagain) ☕
+NestAgain ist und bleibt kostenlos. Wer Danke sagen möchte: [Einen Kaffee spendieren auf Ko-fi](https://ko-fi.com/stefanstolzki) ☕
 Freiwillige Zahlungen sind ein Dankeschön ohne Gegenleistung und keine Spenden im steuerlichen Sinn.
 
 ## Lizenz und Haftungsausschluss
@@ -67,7 +69,7 @@ NestAgain steht mit ihnen in keiner Verbindung.
 
 NestAgain arranges parts from SVG files on sheets to save material – an alternative to
 Deepnest. SVG in (e.g. from CorelDRAW), nested SVG out (e.g. for LightBurn). Exact contours,
-parts in holes, common cut lines, fill mode, automatic rotations, multiple sheet sizes,
+parts in holes, common cut lines, fill mode, automatic rotations, selectable start corner, multiple sheet sizes with automatic sheet choice,
 projects, German and English UI. Works fully offline.
 
 **Download:** latest `NestAgain-<Version>-Setup.exe` under [Releases](../../releases).
@@ -76,7 +78,7 @@ If Windows SmartScreen appears: *More info → Run anyway*.
 **Feedback:** bug reports, suggestions and feature requests are welcome as
 [issues](../../issues). Development rests solely with the author.
 
-**Support:** NestAgain is free. If you'd like to say thanks: [buy me a coffee on Ko-fi](https://ko-fi.com/nestagain) ☕
+**Support:** NestAgain is free. If you'd like to say thanks: [buy me a coffee on Ko-fi](https://ko-fi.com/stefanstolzki) ☕
 
 **License and disclaimer:** Freeware, © 2026 Stefan Stolzki, all rights reserved; see
 [LICENSE.txt](LICENSE.txt). Free to use privately and commercially; no modification,
