@@ -11,6 +11,7 @@ Deepnest. SVG rein (z. B. aus CorelDRAW), genestete SVG raus (z. B. für LightBu
 ## Funktionen
 
 - Exakte Konturen, Kurven und Farben bleiben im Export erhalten (Farben = LightBurn-Ebenen)
+- Export als SVG oder DXF (für andere Lasersoftware und CNC)
 - Teile in Löchern großer Teile, gemeinsame Schnittlinien, Füllmodus („Wie oft passt das Teil?“)
 - Drehungen automatisch je Teil, Abstand und Randabstand in mm
 - Startecke wählbar (z. B. unten links), passend zum Laser
@@ -70,7 +71,7 @@ NestAgain steht mit ihnen in keiner Verbindung.
 NestAgain arranges parts from SVG files on sheets to save material – an alternative to
 Deepnest. SVG in (e.g. from CorelDRAW), nested SVG out (e.g. for LightBurn). Exact contours,
 parts in holes, common cut lines, fill mode, automatic rotations, selectable start corner, multiple sheet sizes with automatic sheet choice,
-projects, German and English UI. Works fully offline.
+projects, SVG or DXF export, German and English UI. Works fully offline.
 
 **Download:** latest `NestAgain-<Version>-Setup.exe` under [Releases](../../releases).
 If Windows SmartScreen appears: *More info → Run anyway*.
